@@ -9,11 +9,11 @@ a simple password analyzer
 - Common passwords
 
 ## How scoring works
-What adds points, what removes them, and the score needed
-for WEAK, MEDIUM and STRONG.
+Each vulnerability it catches, it deducts points depending on its weight or adds points if the vulnerability passes. 
 
 ## How to run
-python password.py
+python password.py 
+
 common.txt should be in the file with password.py
 
 ## Limitations
